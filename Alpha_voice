@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Alpha Voice - Official</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="yt-nav">
+        <div class="nav-left">
+            <span>☰</span>
+         <nav style="display: flex !important; flex-direction: row !important; align-items: center; justify-content: space-between; background: #0f0f0f; color: white; padding: 10px 20px; height: 60px;">
+    
+    <div style="display: flex; align-items: center; gap: 15px;">
+        <span style="font-size: 20px; cursor: pointer;">☰</span>
+        <div style="font-weight: bold; font-size: 18px; white-space: nowrap;">
+            <span style="background: red; padding: 2px 6px; border-radius: 4px;">A</span> Alpha Voice
+        </div>
+    </div>
+
+    <div style="display: flex; flex: 1; justify-content: center; margin: 0 20px;">
+        <div style="display: flex; width: 100%; max-width: 500px; background: #121212; border: 1px solid #333; border-radius: 40px; overflow: hidden;">
+            <input type="text" placeholder="Shakisha..." style="flex: 1; background: transparent; border: none; color: white; padding: 8px 15px; outline: none;">
+            <button style="background: #222; border: none; color: white; padding: 0 15px; cursor: pointer;">🔍</button>
+        </div>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 20px;">
+        <span style="font-size: 20px; cursor: pointer;">📹</span>
+        <span style="font-size: 20px; cursor: pointer;">🔔</span>
+        <div style="width: 32px; height: 32px; background: #3f51b5; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">A</div>
+    </div>
+
+</nav>
+
+    <main class="content-wrapper">
+        <div class="hero">
+            <h1>THE ALPHA VOICE</h1>
+            <p>"Ijwi rya mbere ry’inzozi zawe"</p>
+        </div>
+
+        <div class="video-grid">
+            
+            <div class="v-card">
+                <div class="thumb">
+                    <iframe src="https://www.youtube.com/embed/lRrC_d6dRZw?autoplay=0&loop=1&playlist=lRrC_d6dRZw" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="v-info">
+                    <h4>Inkingi z'Iterambere: Inzozi za NIT</h4>
+                    <p>The Alpha Voice • 1.2K views</p>
+                </div>
+            </div>
+
+            <div class="v-card">
+                <div class="thumb">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0&loop=1&playlist=dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="v-info">
+                    <h4>Rubyiruko Twirinde Ibiyobyabwenge</h4>
+                    <p>The Alpha Voice • 850 views</p>
+                </div>
+            </div>
+
+            <div class="v-card">
+                <div class="thumb">
+                    <iframe src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/facebook/videos/10153231339121729/&show_text=0" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="v-info">
+                    <h4>Inkovu z'Amateka n'Icyizere</h4>
+                    <p>The Alpha Voice • 2K views</p>
+                </div>
+            </div>
+
+            <div class="v-card">
+                <div class="thumb">
+                    <iframe src="httphttps://www.facebook.com/help/1041553655923544/?helpref=uf_share></iframe>
+                </div>
+                <div class="v-info">
+                    <h4>Umunyatekinisiye mu busizi</h4>
+                    <p>The Alpha Voice • 500 views</p>
+                </div>
+            </div>
+
+            </div>
+
+        <footer class="yt-footer">
+            <p>© 2026 The Alpha Voice - NIT Student Project</p>
+        </footer>
+    </main>
+
+    <script async src="https://www.instagram.com/embed.js"></script>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v15.0"></script>
+</body>
+</html>
